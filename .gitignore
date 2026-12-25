@@ -1,10 +1,25 @@
-*.sqlite*
+# Environment & secrets
 .env
 .env.*
 !.env.example
-node_modules/
-.svelte-kit/
+local.properties
+
+# Android & Gradle build outputs
+.gradle/
+.kotlin/
+.build-outputs/
 build/
-.vercel/
-supabase/.temp/
-shared/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores (keep debug.keystore.base64 for CI decoding)
+*.jks
+debug.keystore
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
