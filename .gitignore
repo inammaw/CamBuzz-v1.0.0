@@ -1,0 +1,10 @@
+*.sqlite*
+.env
+.env.*
+!.env.example
+node_modules/
+.svelte-kit/
+build/
+.vercel/
+supabase/.temp/
+shared/

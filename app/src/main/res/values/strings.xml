@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CamBuzz</string>
+    <string name="tab_hive">Hive</string>
+    <string name="tab_events">Events</string>
+    <string name="tab_clubs">Clubs</string>
+    <string name="tab_market">Market</string>
+    <string name="tab_inbox">Inbox</string>
+    <string name="desk_title">Campus desk</string>
+    <string name="admin_title">Campus admin</string>
+    <string name="platform_title">Main admin</string>
+    <string name="saved_title">Saved posts</string>
+    <string name="profile_title">Profile</string>
+    <string name="action_create_post">Create post</string>
+    <string name="action_add_event">Add event</string>
+    <string name="action_start_club">Start club</string>
+    <string name="action_list_item">List item</string>
+    <string name="welcome_subtitle">Your private college feed, event calendar, clubs, marketplace, and study desk — all in one hive.</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_up">Create account</string>
+    <string name="explore_demo">Enter Riverdale College</string>
+    <string name="demo_banner">Demo campus · Saved locally on this device</string>
+</resources>
